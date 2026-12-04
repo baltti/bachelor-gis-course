@@ -107,5 +107,14 @@
   },
   "overlay.qmd": {
     "overlay.html": "d219dd9c"
+  },
+  "relative-area.qmd": {
+    "relative-area.html": "bad1bbe8"
+  },
+  "nspd.qmd": {
+    "nspd.html": "a53aff20"
+  },
+  "point-density.qmd": {
+    "point-density.html": "f66b3ffd"
   }
 }

@@ -48,6 +48,7 @@ website:
         - terrain.qmd
         - georeferencing.qmd
         - overlay.qmd
+        - relative-area.qmd
 
 
 format:
