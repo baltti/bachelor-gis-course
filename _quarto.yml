@@ -47,6 +47,8 @@ website:
         - visualisation.qmd
         - terrain.qmd
         - georeferencing.qmd
+        - nspd.qmd
+        - point-density.qmd
         - overlay.qmd
         - relative-area.qmd
 
