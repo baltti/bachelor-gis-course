@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Выбор земельного участка – Геоинформационные системы</title>
+<title>Выбор оптимального земельного участка – Геоинформационные системы</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -113,6 +113,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Практикум</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li class="dropdown-header">Основы работы в QGIS</li>
         <li>
     <a class="dropdown-item" href="./start.html">
  <span class="dropdown-text">Установка программы</span></a>
@@ -126,10 +127,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Проект в QGIS</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./osm.html">
- <span class="dropdown-text">Работа с данными OSM</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./style.html">
  <span class="dropdown-text">Общие настройки стиля объектов</span></a>
   </li>  
@@ -137,13 +134,41 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="./crs.html">
  <span class="dropdown-text">Работа с системами координат</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с открытыми данными</li>
         <li>
-    <a class="dropdown-item" href="./floor area ratio.html">
- <span class="dropdown-text">Расчет плотности застройки</span></a>
+    <a class="dropdown-item" href="./osm.html">
+ <span class="dropdown-text">Работа с данными OSM</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./nspd.html">
+ <span class="dropdown-text">Загрузка данных открытых государственных порталов</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Оформление карт</li>
+        <li>
+    <a class="dropdown-item" href="./visualisation.html">
+ <span class="dropdown-text">Создание тематических карт</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./layout.html">
  <span class="dropdown-text">Оформление карт и макеты</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с растрами</li>
+        <li>
+    <a class="dropdown-item" href="./terrain.html">
+ <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./georeferencing.html">
+ <span class="dropdown-text">Привязка растров</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Основы пространственного анализа</li>
+        <li>
+    <a class="dropdown-item" href="./floor area ratio.html">
+ <span class="dropdown-text">Расчет плотности застройки</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./buffer.html">
@@ -158,20 +183,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Поиск ближайшего объекта сервиса</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./visualisation.html">
- <span class="dropdown-text">Создание тематических карт</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./terrain.html">
- <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./georeferencing.html">
- <span class="dropdown-text">Привязка растров</span></a>
+    <a class="dropdown-item" href="./point-density.html">
+ <span class="dropdown-text">Анализ данных ДТП</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./overlay.html">
- <span class="dropdown-text">Выбор земельного участка</span></a>
+ <span class="dropdown-text">Выбор оптимального земельного участка</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./relative-area.html">
@@ -206,7 +223,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./overlay.html">Выбор земельного участка</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./floor area ratio.html">Основы пространственного анализа</a></li><li class="breadcrumb-item"><a href="./overlay.html">Выбор оптимального земельного участка</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -224,102 +241,169 @@ ul.task-list li input[type="checkbox"] {
       </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Основы работы в QGIS</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./start.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Установка программы</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./basics.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Начало работы</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./project.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Проект в QGIS</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./osm.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Работа с данными OSM</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./style.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Общие настройки стиля объектов</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./crs.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Работа с системами координат</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с открытыми данными</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./floor area ratio.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Расчет плотности застройки</span></a>
+  <a href="./osm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Работа с данными OSM</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./layout.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Оформление карт и макеты</span></a>
+  <a href="./nspd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Загрузка данных открытых государственных порталов</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./buffer.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Анализ доступности объектов</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./service-provision.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Анализ доступности и обеспеченности</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./location-allocation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Поиск ближайшего объекта сервиса</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Оформление карт</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./visualisation.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Создание тематических карт</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./layout.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Оформление карт и макеты</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с растрами</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./terrain.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Создание карты рельефа и построение профилей местности</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./georeferencing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Привязка растров</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Основы пространственного анализа</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./overlay.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Выбор земельного участка</span></a>
+  <a href="./floor area ratio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Расчет плотности застройки</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./buffer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности объектов</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./service-provision.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности и обеспеченности</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./location-allocation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Поиск ближайшего объекта сервиса</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./point-density.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ данных ДТП</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./overlay.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Выбор оптимального земельного участка</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./relative-area.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Анализ пространственных взаимоотношений</span></a>
   </div>
 </li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -330,16 +414,25 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Содержание</h2>
    
   <ul>
-  <li><a href="#исходные-данные" id="toc-исходные-данные" class="nav-link active" data-scroll-target="#исходные-данные">Исходные данные</a></li>
+  <li><a href="#исходные-данные" id="toc-исходные-данные" class="nav-link active" data-scroll-target="#исходные-данные">Исходные данные</a>
+  <ul class="collapse">
+  <li><a href="#задание" id="toc-задание" class="nav-link" data-scroll-target="#задание">Задание</a></li>
+  </ul></li>
+  <li><a href="#порядок-решения-задачи" id="toc-порядок-решения-задачи" class="nav-link" data-scroll-target="#порядок-решения-задачи">Порядок решения задачи</a>
+  <ul class="collapse">
+  <li><a href="#поиск-земельных-участков-заданной-площади" id="toc-поиск-земельных-участков-заданной-площади" class="nav-link" data-scroll-target="#поиск-земельных-участков-заданной-площади">Поиск земельных участков заданной площади</a></li>
+  <li><a href="#поиск-земельных-участков-в-жилой-зоне-не-попадающих-в-зоны-с-особыми-условиями-использования-территорий" id="toc-поиск-земельных-участков-в-жилой-зоне-не-попадающих-в-зоны-с-особыми-условиями-использования-территорий" class="nav-link" data-scroll-target="#поиск-земельных-участков-в-жилой-зоне-не-попадающих-в-зоны-с-особыми-условиями-использования-территорий">Поиск земельных участков в жилой зоне, не попадающих в зоны с особыми условиями использования территорий</a></li>
+  <li><a href="#поиск-по-расположению-относительно-объектов-социальной-инфраструктуры" id="toc-поиск-по-расположению-относительно-объектов-социальной-инфраструктуры" class="nav-link" data-scroll-target="#поиск-по-расположению-относительно-объектов-социальной-инфраструктуры">Поиск по расположению относительно объектов социальной инфраструктуры</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./floor area ratio.html">Основы пространственного анализа</a></li><li class="breadcrumb-item"><a href="./overlay.html">Выбор оптимального земельного участка</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Выбор земельного участка</h1>
+<h1 class="title">Выбор оптимального земельного участка</h1>
 </div>
 
 
@@ -359,8 +452,136 @@ ul.task-list li input[type="checkbox"] {
 <section id="исходные-данные" class="level1">
 <h1>Исходные данные</h1>
 <p>Исходные данные и текст задания доступны по ссылке: <a href="https://disk.yandex.ru/d/I1YZcudOaRx-5g" class="uri">https://disk.yandex.ru/d/I1YZcudOaRx-5g</a></p>
+<section id="задание" class="level2">
+<h2 class="anchored" data-anchor-id="задание">Задание</h2>
+<p>Выберите земельный участок для строительства, исходя из следующих условий:</p>
+<p>1. площадь земельного участка должна быть не менее 10000 квадратных метров</p>
+<p>2. земельный участок должен полностью находиться в жилой зоне</p>
+<p>3. участок не должен быть расположен на территории зон с особыми условиями использования территорий</p>
+<p>4. участок должен полностью попадать в зоны доступности объектов социальной инфраструктуры: 300 метров для детского сада, 500 метров для школы, 1000 метров от поликлиники.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+На заметку
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Ниже описан только один из вариантов решения задачи.</p>
+</div>
+</div>
+<p>Рассмотрим поиск оптимального земельного участка по этапам.</p>
+</section>
+</section>
+<section id="порядок-решения-задачи" class="level1">
+<h1>Порядок решения задачи</h1>
+<section id="поиск-земельных-участков-заданной-площади" class="level2">
+<h2 class="anchored" data-anchor-id="поиск-земельных-участков-заданной-площади">Поиск земельных участков заданной площади</h2>
+<p>Для определения земельных участков, которые подходят по площади, в первую очередь необходимо рассчитать ее.</p>
+<p>Сделать это можно с помощью модуля <em>Calculate geometry</em> или с использованием калькулятора полей.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Внимание
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Будьте внимательны: если вы будете использовать калькулятор полей, то сначала нужно перепроецировать слой в плоскую прямоугольную систему координат (UTM или Гаусса-Крюгера).</p>
+<p>Если вы будете использовать модуль <em>Calculate geometry</em>, то расчет площади тоже нужно осуществлять в плоской прямоугольной системе координат.</p>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-483272947.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>После расчета к слою земельных участков может быть применен фильтр с условием ограничения по площади.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2457988061.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="800"></p>
+</figure>
+</div>
+</section>
+<section id="поиск-земельных-участков-в-жилой-зоне-не-попадающих-в-зоны-с-особыми-условиями-использования-территорий" class="level2">
+<h2 class="anchored" data-anchor-id="поиск-земельных-участков-в-жилой-зоне-не-попадающих-в-зоны-с-особыми-условиями-использования-территорий">Поиск земельных участков в жилой зоне, не попадающих в зоны с особыми условиями использования территорий</h2>
+<p>Для того, чтобы найти земельные участки, которые одновременно попадают в жилые зоны, но не попадают в зоны с особыми условиями использования территории (ЗОУИТ), в первую очередь найдем части жилых зон за пределами ЗОУИТ.</p>
+<p>В первую очередь отфильтруем территориальные зоны так, чтобы остались только жилые зоны.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1067260630.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>Далее с помощью одной из операций оверлейного анализа определим жилые зоны за пределами ЗОУИТ.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1920712777.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>Полученные части типов землепользования позволят найти земельные участки, которые удовлетворяют условиям 2 и 3 задачи.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-4251011090.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>Для определения земельных участков согласно условиям 2 и 3 извлечем объекты по расположению. В данном случае важно, чтобы земельные участки полностью находились внутри определенного типа землепользования.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-889375936.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+</section>
+<section id="поиск-по-расположению-относительно-объектов-социальной-инфраструктуры" class="level2">
+<h2 class="anchored" data-anchor-id="поиск-по-расположению-относительно-объектов-социальной-инфраструктуры">Поиск по расположению относительно объектов социальной инфраструктуры</h2>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+На заметку
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>На этом этапе вы можете воспользоваться функцией <em>Разбить слой</em> и создать отдельные слои с объектами разного типа.</p>
+</div>
+</div>
+<p>Для построения буферных зон нужного размера в метрах, на первом этапе нужно перепроецировать слой с объектами социальной инфрастуктуры.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2120086313.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<p>При построении буферных зон для указания размера воспользуемся не конкретным числом, а переопределением на основе данных и условным выражением.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-928182973.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<p>Выражение примет следующий вид:</p>
+<pre><code>case when  "Тип объекта" = 'Школа'  then 500
+when "Тип объекта" = 'Детский сад'  then 300
+when "Тип объекта" = 'Поликлиника'  then 1000
+end</code></pre>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2853449364.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<p>Итогом станет слой с буферными зонами, размеры которых будут варьироваться в зависимости от типа объекта.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2192179599.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>На последнем этапе осталось найти земельный участок, который попадает во все типы буферных зон. Сделать это можно с помощью извлечение по расположению или оверлейных операций.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

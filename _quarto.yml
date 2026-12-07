@@ -33,24 +33,34 @@ website:
       style: "docked"
       collapse-level: 1
       contents:
-        - start.qmd
-        - basics.qmd
-        - project.qmd
-        - osm.qmd
-        - style.qmd
-        - crs.qmd
-        - floor area ratio.qmd
-        - layout.qmd
-        - buffer.qmd
-        - service-provision.qmd
-        - location-allocation.qmd
-        - visualisation.qmd
-        - terrain.qmd
-        - georeferencing.qmd
-        - nspd.qmd
-        - point-density.qmd
-        - overlay.qmd
-        - relative-area.qmd
+        - section: "Основы работы в QGIS"
+          contents:
+            - start.qmd
+            - basics.qmd
+            - project.qmd
+            - style.qmd
+            - crs.qmd
+        - section: "Работа с открытыми данными"
+          contents:   
+            - osm.qmd
+            - nspd.qmd
+        - section: "Оформление карт"
+          contents:
+            - visualisation.qmd
+            - layout.qmd
+        - section: "Работа с растрами"
+          contents:
+            - terrain.qmd
+            - georeferencing.qmd
+        - section: "Основы пространственного анализа"
+          contents:
+            - floor area ratio.qmd
+            - buffer.qmd
+            - service-provision.qmd
+            - location-allocation.qmd
+            - point-density.qmd
+            - overlay.qmd
+            - relative-area.qmd
 
 
 format:

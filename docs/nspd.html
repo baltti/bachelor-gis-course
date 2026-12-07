@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -113,6 +113,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Практикум</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li class="dropdown-header">Основы работы в QGIS</li>
         <li>
     <a class="dropdown-item" href="./start.html">
  <span class="dropdown-text">Установка программы</span></a>
@@ -126,10 +127,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Проект в QGIS</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./osm.html">
- <span class="dropdown-text">Работа с данными OSM</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./style.html">
  <span class="dropdown-text">Общие настройки стиля объектов</span></a>
   </li>  
@@ -137,13 +134,41 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="./crs.html">
  <span class="dropdown-text">Работа с системами координат</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с открытыми данными</li>
         <li>
-    <a class="dropdown-item" href="./floor area ratio.html">
- <span class="dropdown-text">Расчет плотности застройки</span></a>
+    <a class="dropdown-item" href="./osm.html">
+ <span class="dropdown-text">Работа с данными OSM</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./nspd.html">
+ <span class="dropdown-text">Загрузка данных открытых государственных порталов</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Оформление карт</li>
+        <li>
+    <a class="dropdown-item" href="./visualisation.html">
+ <span class="dropdown-text">Создание тематических карт</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./layout.html">
  <span class="dropdown-text">Оформление карт и макеты</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с растрами</li>
+        <li>
+    <a class="dropdown-item" href="./terrain.html">
+ <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./georeferencing.html">
+ <span class="dropdown-text">Привязка растров</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Основы пространственного анализа</li>
+        <li>
+    <a class="dropdown-item" href="./floor area ratio.html">
+ <span class="dropdown-text">Расчет плотности застройки</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./buffer.html">
@@ -158,20 +183,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Поиск ближайшего объекта сервиса</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./visualisation.html">
- <span class="dropdown-text">Создание тематических карт</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./terrain.html">
- <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./georeferencing.html">
- <span class="dropdown-text">Привязка растров</span></a>
+    <a class="dropdown-item" href="./point-density.html">
+ <span class="dropdown-text">Анализ данных ДТП</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./overlay.html">
- <span class="dropdown-text">Выбор земельного участка</span></a>
+ <span class="dropdown-text">Выбор оптимального земельного участка</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./relative-area.html">
@@ -201,18 +218,216 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./osm.html">Работа с открытыми данными</a></li><li class="breadcrumb-item"><a href="./nspd.html">Загрузка данных открытых государственных порталов</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/logo_urbanistika_ITMO_itog_RUS_plashka_ikonka_white.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/logo_urbanistika_ITMO_itog_RUS_plashka_ikonka_white.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Основы работы в QGIS</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./start.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Установка программы</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./basics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Начало работы</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./project.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Проект в QGIS</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./style.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Общие настройки стиля объектов</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./crs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Работа с системами координат</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Работа с открытыми данными</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./osm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Работа с данными OSM</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nspd.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Загрузка данных открытых государственных порталов</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Оформление карт</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./visualisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Создание тематических карт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./layout.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Оформление карт и макеты</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с растрами</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./terrain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Создание карты рельефа и построение профилей местности</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./georeferencing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Привязка растров</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Основы пространственного анализа</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./floor area ratio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Расчет плотности застройки</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./buffer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности объектов</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./service-provision.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности и обеспеченности</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./location-allocation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Поиск ближайшего объекта сервиса</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./point-density.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ данных ДТП</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./overlay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Выбор оптимального земельного участка</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./relative-area.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ пространственных взаимоотношений</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul>
+  <li><a href="#региональная-геоинформационная-система-санкт-петербурга" id="toc-региональная-геоинформационная-система-санкт-петербурга" class="nav-link active" data-scroll-target="#региональная-геоинформационная-система-санкт-петербурга">Региональная геоинформационная система Санкт-Петербурга</a></li>
+  <li><a href="#национальная-система-пространственных-данных" id="toc-национальная-система-пространственных-данных" class="nav-link" data-scroll-target="#национальная-система-пространственных-данных">Национальная система пространственных данных</a>
+  <ul class="collapse">
+  <li><a href="#общие-сведения" id="toc-общие-сведения" class="nav-link" data-scroll-target="#общие-сведения">Общие сведения</a></li>
+  <li><a href="#модуль-kolba" id="toc-модуль-kolba" class="nav-link" data-scroll-target="#модуль-kolba">Модуль Kolba</a></li>
+  <li><a href="#модуль-поиск-по-публичной-кадастровой-карте-нспд" id="toc-модуль-поиск-по-публичной-кадастровой-карте-нспд" class="nav-link" data-scroll-target="#модуль-поиск-по-публичной-кадастровой-карте-нспд">Модуль Поиск по публичной кадастровой карте НСПД</a></li>
+  </ul></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./osm.html">Работа с открытыми данными</a></li><li class="breadcrumb-item"><a href="./nspd.html">Загрузка данных открытых государственных порталов</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Загрузка данных открытых государственных порталов</h1>
 </div>
@@ -231,10 +446,227 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Важно
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Лучше всего оба описанных сервиса работают либо при установленных на вашем компьютере сертификатах безопасности Минцифры, либо с использованием Яндекс.Браузера.</p>
+</div>
+</div>
+<section id="региональная-геоинформационная-система-санкт-петербурга" class="level1">
+<h1>Региональная геоинформационная система Санкт-Петербурга</h1>
+<p>Региональная геоинформационная система доступна по ссылке <a href="https://rgis.spb.ru/" class="uri">https://rgis.spb.ru/</a> и содержит:</p>
+<ul>
+<li><p>сведения об объектах недвижимости</p></li>
+<li><p>сведения об объектах землеустройства</p></li>
+<li><p>пространственные данные, представляемые органами государственной власти, органами местного самоуправления и организациями Санкт-Петербурга</p></li>
+<li><p>иная картографическая и статистическая информация</p></li>
+</ul>
+<p>Вся информация доступна в виде веб-карты, которая открывается по кнопке <strong>Интернет-карта РГИС</strong>.</p>
+<p>В правой части окна есть элементы управления содержанием карты и перечнем слоев. Там вы можете выбрать готовый набор слоев или сформировать свой при необходимости.</p>
+<p><img src="images/clipboard-1145318623.png" class="img-fluid"></p>
+<p><img src="images/clipboard-1473968877.png" class="img-fluid"></p>
+<p>Кликнув на карту, вы сможете увидеть все объекты, которые попали в выбранную вами точку.</p>
+<p><img src="images/clipboard-1018804790.png" class="img-fluid"></p>
+<p>В открывшемся перечне объектов вы можете развернуть нужный вам и посмотреть его характеристики, внесенные в РГИС.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3398154488.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="700"></p>
+</figure>
+</div>
+<p>РГИС позволяет выгружать обзорную информацию и информацию о конкретных объектах, попавших в данную точку:</p>
+<ul>
+<li><p><img src="images/clipboard-1366802697.png" class="img-fluid" width="61"> <em>сформировать отчет в указанной точке</em> - обзорная информация обо всех объектах;</p></li>
+<li><p><img src="images/clipboard-2117998714.png" class="img-fluid" width="58"> <em>сформировать отчет в границах текущего объекта</em> - обзорная информация для конкретного выбранного объекта;</p></li>
+<li><p><img src="images/clipboard-114697269.png" width="58" height="56"> <em>получить сведения о земельном участке</em> - градостроительная информация и сведения из ЕГРН для конкретного земельного участка;</p></li>
+<li><p><img src="images/clipboard-3335818754.png" class="img-fluid" width="53"> <em>получить ведомость координат ЗУ</em> - формирует таблицу с координатами характерных точек земельного участка.</p></li>
+</ul>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Предупреждение
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Последние две опции доступны только для земельных участков.</p>
+<p>Координаты характерных точек земельных участков отображаются в местной системе координат Санкт-Петербурга - МСК-1964.</p>
+</div>
+</div>
+</section>
+<section id="национальная-система-пространственных-данных" class="level1">
+<h1>Национальная система пространственных данных</h1>
+<section id="общие-сведения" class="level2">
+<h2 class="anchored" data-anchor-id="общие-сведения">Общие сведения</h2>
+<blockquote class="blockquote">
+<p>Национальная система пространственных данных (НСПД)<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> — это государственная цифровая платформа, созданная в рамках государственной программы Российской Федерации «Национальная система пространственных данных». Ее основная задача — объединение достоверных сведений о земле, недвижимости и территориях в едином информационном пространстве.</p>
+<p>НСПД создаётся и развивается Росреестром и обеспечивает удобный доступ к пространственным данным для граждан, бизнеса и органов власти.</p>
+<p><strong>Какие задачи решает НСПД</strong></p>
+<p>НСПД обеспечивает доступ к пространственным данным и сведениям, содержащимся в государственных информационных системах и ресурсах.</p>
+<p>Использование единой платформы позволяет получать актуальную информацию о земельных участках, объектах недвижимости, территориальных зонах, границах населённых пунктов и других объектах пространственного планирования.</p>
+<p>Кроме того, система способствует повышению эффективности управления земельно-имущественным комплексом и упрощает получение необходимых сведений.</p>
+<p><strong>Кто может пользоваться системой</strong></p>
+<p>Портал НСПД доступен для широкого круга пользователей, включая граждан, представителей бизнеса, кадастровых инженеров, органы государственной власти и органы местного самоуправления.</p>
+<p>Сервис помогает получать необходимые данные для планирования строительства, оформления недвижимости, подготовки инвестиционных проектов и решения иных задач, связанных с использованием земель и объектов недвижимости.</p>
+<p><strong>Преимущества НСПД :</strong></p>
+<p>— доступность сведений в режиме онлайн;</p>
+<p>— удобная работа с интерактивной картой;</p>
+<p>— открытость пространственных данных;</p>
+<p>— сокращение времени на поиск необходимой информации;</p>
+<p>— повышение прозрачности земельно-имущественных отношений.</p>
+</blockquote>
+<p>НСПД доступна по ссылке <a href="https://www.nspd.gov.ru/" class="uri">https://www.nspd.gov.ru/</a></p>
+<p>После перехода на карту вы можете выбирать слои для отображения и получать сведения об объектах НСПД.</p>
+<p><img src="images/clipboard-829466980.png" class="img-fluid"></p>
+</section>
+<section id="модуль-kolba" class="level2">
+<h2 class="anchored" data-anchor-id="модуль-kolba">Модуль Kolba</h2>
+<blockquote class="blockquote">
+<p><strong>Колба</strong> — это виджет для запуска других плагинов, точнее, Python-скриптов напрямую в QGIS, без установки ZIP-файлов.<br>
+Вы просто указываете путь к папке со скриптами — Колба показывает их список и позволяет запускать по двойному клику.<br>
+<br>
+<strong>Зачем это нужно?</strong> При распространении плагинов в виде ZIP-архивов внутри корпоративной сети, приходится: перезапаковывать плагин, обновлять данные в xml-файле репозитория, уведомлять коллег.<br>
+В Колбе этот процесс не нужен: если скрипт обновлён в общей папке — пользователи сразу запускают актуальную версию, без какого-либо обновления модулей.<br>
+<br>
+✅ Для установки Колбы нужно зайти в Модули - Управление модулей - в поиске найти плагин <u><strong>Kolba</strong></u> и установить его.<br>
+<br>
+<strong>🔑 Дополнительная возможность</strong> 🔑<br>
+В Колбе можно загружать скрипты по прямой ссылке из интернета.<br>
+Например, кто-то публикует Python-файл в интернете, после чего другие пользователи могут скачать его прямо в интерфейсе Колбы и запустить.</p>
+<p>Документация доступна по ссылке <a href="https://github.com/pavelpereverzev/kolba/blob/main/README.ru.md" class="uri">https://github.com/pavelpereverzev/kolba/blob/main/README.ru.md</a></p>
+</blockquote>
+<p>После установки и запуска модуля необходимо указать папку для сохранения скриптов, после чего вы можете добавлять их себе.</p>
+<p><img src="images/clipboard-1593253700.png" class="img-fluid"></p>
+<p>В каталоге модуля уже есть ряд скриптов. Для загрузки данных НСПД вам нужен тот, который называется <strong>nspd_navigator_local</strong>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1742308883.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="800"></p>
+</figure>
+</div>
+<p>После сохранения скрипта (кнопка <em>Save script</em>) вы можете выбрать его и запустить в окне модуля.</p>
+<p>Итогом запуска скрипта станет новая панель под панелью слоев, где вы можете выбрать нужную вам подложку.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2181590017.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="700"></p>
+</figure>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Важно
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Для корректной загрузки желательно выбрать режим <em>XYZ-подложка</em>.</p>
+<p>Обратите внимание, что в этом случае данные НСПД будут загружаться только как растровая подложка, которую вы можете использовать в своем проекте для отображения или оцифровки.</p>
+</div>
+</div>
+</section>
+<section id="модуль-поиск-по-публичной-кадастровой-карте-нспд" class="level2">
+<h2 class="anchored" data-anchor-id="модуль-поиск-по-публичной-кадастровой-карте-нспд">Модуль Поиск по публичной кадастровой карте НСПД</h2>
+<p>В репозитории модулей вы можете найти его под названием <strong>rosreestr-search-qgis-plugin</strong>.</p>
+<p><img src="images/clipboard-1920649679.png" class="img-fluid"></p>
+<p>После установки модуль появится у вас на панели инструментов в виде значка <img src="images/clipboard-2230672067.png" class="img-fluid" width="44">, а также в строке меню.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2928934446.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="800"></p>
+</figure>
+</div>
+<p>В модуле вы можете добавлять подложки публичной кадастровой карты, НСПД и некоторые сторонние.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Внимание
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Добавление подложек требует установки на вашем компьютере сертификатов безопасности Минцифры.</p>
+</div>
+</div>
+<p><img src="images/clipboard-3117203435.png" class="img-fluid"></p>
+<p>Кроме добавления подложек вы можете загружать границы объектов в векторном формате. Для этого на портале НСПД вам необходимо найти кадастровый (для земельных участков и единиц кадастрового деления) или реестровый номер (для остальных видов объектов).</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+На заметку
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Кадастровый номер<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> - это уникальный цифровой код, который присваивают каждому объекту недвижимости (земельному участку, дому, квартире, гаражу, машино-месту и т.д.) при постановке на государственный кадастровый учёт.<br>
+Каждому объекту недвижимости присваивается уникальный номер, он не меняется даже при смене собственника. То есть, если недвижимость переходит к новому владельцу в результате какой-либо сделки, кадастровый номер остаётся прежним.<br>
+Структура уникального идентификатора имеет следующий вид: 58:29:0010101:15, где: 58 – кадастровый округ; 29 – кадастровый район; 0010101 – учётный номер кадастрового квартала; 15 - порядковый номер записи об объекте в Едином государственном реестре недвижимости (ЕГРН).</p>
+<p>У реестровых номеров немного отличается структура, но найти их также можно на портале НСПД.</p>
+</div>
+</div>
+<p>На портале НСПД необходимо включить нужные вам слои, кликнуть на карте и найти интересующий вас объект. Раскрыть информацию об этом объекте и скопировать кадастровый или реестровый номер.</p>
+<p><img src="images/clipboard-3809155271.png" class="img-fluid"></p>
+<p>Этот номер необходимо вставить в строку поиска модуля. По клику на кнопку <em>Найти участок</em>, на вашей карте появится нужный вам объект в виде нового векторного слоя.</p>
+<p><img src="images/clipboard-1471257037.png" class="img-fluid"></p>
+<p>Новый слой будет называться <em>pkk_poly</em>.</p>
+<p><img src="images/clipboard-1553895563.png" class="img-fluid"></p>
+<p>После этого вы можете сохранить объект себе в векторном формате.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Внимание
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Поиск объектов с помощью этого модуля может осуществляться только по одному.</p>
+<p>Если вы будете искать другой объект, то в слое <em>pkk_poly</em> пропадет предыдущий и появится результат нового поиска. Поэтому будьте внимательны и не забывайте сохранять себе результаты в новый специально созданный для этого слой или просто сохранять результаты в виде файла.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Дополнительно
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Если у вас на компьютере установлены сертификаты безопасноти Минцифры, вы можете осуществлять поиск объектов по охвату с помощью модуля <strong>NSPD_Fetcher</strong>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3918274392.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+</div>
+</div>
 
 
+</section>
+</section>
 
-</main> <!-- /main -->
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Сноски</h2>
+
+<ol>
+<li id="fn1"><p><strong>Что такое Национальная система пространственных данных и для чего она создана?</strong> <a href="https://rosreestr.gov.ru/press/news/500481/" class="uri">https://rosreestr.gov.ru/press/news/500481/</a><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>Кадастровый номер объекта недвижимости и его назначение</strong> <a href="https://rosreestr.gov.ru/press/news/504760/" class="uri">https://rosreestr.gov.ru/press/news/504760/</a><a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

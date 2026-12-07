@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -113,6 +113,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Практикум</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li class="dropdown-header">Основы работы в QGIS</li>
         <li>
     <a class="dropdown-item" href="./start.html">
  <span class="dropdown-text">Установка программы</span></a>
@@ -126,10 +127,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Проект в QGIS</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./osm.html">
- <span class="dropdown-text">Работа с данными OSM</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./style.html">
  <span class="dropdown-text">Общие настройки стиля объектов</span></a>
   </li>  
@@ -137,13 +134,41 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="./crs.html">
  <span class="dropdown-text">Работа с системами координат</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с открытыми данными</li>
         <li>
-    <a class="dropdown-item" href="./floor area ratio.html">
- <span class="dropdown-text">Расчет плотности застройки</span></a>
+    <a class="dropdown-item" href="./osm.html">
+ <span class="dropdown-text">Работа с данными OSM</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./nspd.html">
+ <span class="dropdown-text">Загрузка данных открытых государственных порталов</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Оформление карт</li>
+        <li>
+    <a class="dropdown-item" href="./visualisation.html">
+ <span class="dropdown-text">Создание тематических карт</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./layout.html">
  <span class="dropdown-text">Оформление карт и макеты</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с растрами</li>
+        <li>
+    <a class="dropdown-item" href="./terrain.html">
+ <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./georeferencing.html">
+ <span class="dropdown-text">Привязка растров</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Основы пространственного анализа</li>
+        <li>
+    <a class="dropdown-item" href="./floor area ratio.html">
+ <span class="dropdown-text">Расчет плотности застройки</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./buffer.html">
@@ -158,20 +183,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Поиск ближайшего объекта сервиса</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./visualisation.html">
- <span class="dropdown-text">Создание тематических карт</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./terrain.html">
- <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./georeferencing.html">
- <span class="dropdown-text">Привязка растров</span></a>
+    <a class="dropdown-item" href="./point-density.html">
+ <span class="dropdown-text">Анализ данных ДТП</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./overlay.html">
- <span class="dropdown-text">Выбор земельного участка</span></a>
+ <span class="dropdown-text">Выбор оптимального земельного участка</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./relative-area.html">
@@ -201,18 +218,212 @@ ul.task-list li input[type="checkbox"] {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./floor area ratio.html">Основы пространственного анализа</a></li><li class="breadcrumb-item"><a href="./point-density.html">Анализ данных ДТП</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./images/logo_urbanistika_ITMO_itog_RUS_plashka_ikonka_white.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./images/logo_urbanistika_ITMO_itog_RUS_plashka_ikonka_white.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Основы работы в QGIS</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./start.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Установка программы</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./basics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Начало работы</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./project.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Проект в QGIS</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./style.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Общие настройки стиля объектов</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./crs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Работа с системами координат</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с открытыми данными</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./osm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Работа с данными OSM</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nspd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Загрузка данных открытых государственных порталов</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Оформление карт</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./visualisation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Создание тематических карт</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./layout.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Оформление карт и макеты</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с растрами</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./terrain.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Создание карты рельефа и построение профилей местности</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./georeferencing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Привязка растров</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Основы пространственного анализа</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./floor area ratio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Расчет плотности застройки</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./buffer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности объектов</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./service-provision.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности и обеспеченности</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./location-allocation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Поиск ближайшего объекта сервиса</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./point-density.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Анализ данных ДТП</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./overlay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Выбор оптимального земельного участка</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./relative-area.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ пространственных взаимоотношений</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul>
+  <li><a href="#исходные-данные" id="toc-исходные-данные" class="nav-link active" data-scroll-target="#исходные-данные">Исходные данные</a></li>
+  <li><a href="#построение-тепловой-карты" id="toc-построение-тепловой-карты" class="nav-link" data-scroll-target="#построение-тепловой-карты">Построение тепловой карты</a></li>
+  <li><a href="#оценка-опасности-аварий-по-улицам" id="toc-оценка-опасности-аварий-по-улицам" class="nav-link" data-scroll-target="#оценка-опасности-аварий-по-улицам">Оценка опасности аварий по улицам</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./floor area ratio.html">Основы пространственного анализа</a></li><li class="breadcrumb-item"><a href="./point-density.html">Анализ данных ДТП</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Анализ данных ДТП</h1>
 </div>
@@ -231,8 +442,119 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="исходные-данные" class="level1">
+<h1>Исходные данные</h1>
+<p>В качестве исходных данных воспользуемся сведениями о дорожно-транспортных происшествиях (ДТП) с портала <strong>Карта ДТП</strong> - <a href="https://dtp-stat.ru/" class="uri">https://dtp-stat.ru/</a></p>
+<p>На основной странице портала вы можете выбрать интересующий вас регион, период и тип ДТП и скачать данные в формате <em>geojson</em>.</p>
+<p><img src="images/clipboard-3566113824.png" class="img-fluid"></p>
+<p>В качестве второго набора исходных данных следует скачать улично-дорожную сеть для той же территории, что и данные о ДТП.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+На заметку
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Вы можете взять данные об улично-дорожной сети из предыдущих работ и скачать данные о ДТП для той же территории.</p>
+</div>
+</div>
+</section>
+<section id="построение-тепловой-карты" class="level1">
+<h1>Построение тепловой карты</h1>
+<p>Тепловая карта - это способ отображения концентрации точечных объектов. Тепловые карты позволяют выявить и оценить плотность событий и/или объектов.</p>
+<p>Тепловые карты позволяют перейти от дискретных точечных объектов к непрерывной поверхности концентрации явления.</p>
+<p>В QGIS тепловые карты реализованы как один из типов стилей точечного слоя.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1689214830.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>При создании тепловой карты таким способом вы можете выбрать:</p>
+<ul>
+<li><p>цветовой ряд - градиент цвета, которым будет отображена концентрация события;</p></li>
+<li><p>радиус - размер окрестности влияния каждой точки (чем он больше, тем более сглаженную поверхность вы получите);</p></li>
+<li><p>максимальное значение - самое большое значение плотности, которое будет отображено на карте;</p></li>
+<li><p>взвесить точки по… - вес (значимость) каждого объекта при построении тепловой карты (например, в случае с ДТП в качестве веса можно использовать количество участников или количество пострадавших, эти аварии будут считаться более важными);</p></li>
+<li><p>качество отрисовки - так как итогом построения тепловой карты является растр, вы можете выбрать его качество (чем выше качество отрисовки, тем меньше будет размер пикселя растра, но тем дольше карта будет отрисовываться).</p></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-4044781797.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="800"></p>
+</figure>
+</div>
+<p>Полученный растр будет полностью перекрывать подложку. Для того, чтобы она была видна можно воспользоваться либо режимом смешивания цветов, либо прозрачностью.</p>
+<p>При использовании режима смешивания вы получите комбинацию цвета вашей подложки и тепловой карты. Однако это может привести к тому, что при оформлении легенда вашего слоя тепловой карты не будет совпадать с цветами на карте.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1796861861.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<p>Прозрачность вы можете задать только для начала вашего градиента, то есть нулевого значения.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2966625758.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="800"></p>
+</figure>
+</div>
+<p>Так вы получите слой, в котором подложка будет видна сквозь маленькие значения концентрации вашей тепловой карты.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-707160784.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Внимание
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>С тепловыми картами следует быть очень внимательными, так как они, во-первых, не позволяют количественно оценить плотность и выраженность того или иного явления, а, во-вторых, динамически меняются при изменении масштаба, что может привести к недо- или переоценке концентрации явления.</p>
+</div>
+</div>
+</section>
+<section id="оценка-опасности-аварий-по-улицам" class="level1">
+<h1>Оценка опасности аварий по улицам</h1>
+<p>Для того, чтобы выявить наиболее опасные с точки зрения ДТП участки улично-дорожной сети, в первую очередь необходимо связать точки аварий с улицами. Воспользуемся инструментом <em>Объединить атрибуты по близости</em>, который позволит присоединить сегментам улично-дорожной сети ближайшие к ним случаи ДТП и их характеристики.</p>
+<p>В качестве первого исходного слоя, то есть слоя, к которому будут присоединяться случаи ДТП, нужно использовать слой улично-дорожной сети. Вторым, то есть присоединяемым слоем будет слой с ДТП.</p>
+<p>Установим значение максимума ближайших соседей (здесь взято немного с избытком, чтобы не пропустить никакие случаи) и максимального расстояния (для того, чтобы присоединить те точки, которые рядом с улицами, но не лежат непосредственно на них).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1868845680.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<p>В качестве присоединяемых полей воспользуемся числом участников и числом пострадавших.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-683566366.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
+<p>Полученный слой на карте будет выглядеть аналогично исходному, но будет содержать в себе еще атрибуты присоединенного слоя. Если сравнить между собой количество объектов, то видно, что их стало более чем в 2 раза больше. Это произошло из-за дублирования сегментов: для каждого случая ДТП был создан новый объект с сегментом улично-дорожной сети, который имеет ту же геометрию, что исходный и новый присоединенный атрибут.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-2913677904.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="600"></p>
+</figure>
+</div>
+<p>Для того, чтобы убрать дубликаты геометрий и рассчитать количество аварий и пострадавших в них для каждого элемента улично-дорожной сети, воспользуемся пространственным агрегированием.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-3672637597.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="1000"></p>
+</figure>
+</div>
+<p>На итоговой карте толщина и цвет линий отображают количество участников ДТП на каждом сегменте улично-дорожной сети.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/clipboard-1275086543.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="900"></p>
+</figure>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

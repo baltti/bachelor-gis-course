@@ -113,6 +113,7 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Практикум</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-">    
+        <li class="dropdown-header">Основы работы в QGIS</li>
         <li>
     <a class="dropdown-item" href="./start.html">
  <span class="dropdown-text">Установка программы</span></a>
@@ -126,10 +127,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Проект в QGIS</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./osm.html">
- <span class="dropdown-text">Работа с данными OSM</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./style.html">
  <span class="dropdown-text">Общие настройки стиля объектов</span></a>
   </li>  
@@ -137,13 +134,41 @@ ul.task-list li input[type="checkbox"] {
     <a class="dropdown-item" href="./crs.html">
  <span class="dropdown-text">Работа с системами координат</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с открытыми данными</li>
         <li>
-    <a class="dropdown-item" href="./floor area ratio.html">
- <span class="dropdown-text">Расчет плотности застройки</span></a>
+    <a class="dropdown-item" href="./osm.html">
+ <span class="dropdown-text">Работа с данными OSM</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./nspd.html">
+ <span class="dropdown-text">Загрузка данных открытых государственных порталов</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Оформление карт</li>
+        <li>
+    <a class="dropdown-item" href="./visualisation.html">
+ <span class="dropdown-text">Создание тематических карт</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./layout.html">
  <span class="dropdown-text">Оформление карт и макеты</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Работа с растрами</li>
+        <li>
+    <a class="dropdown-item" href="./terrain.html">
+ <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./georeferencing.html">
+ <span class="dropdown-text">Привязка растров</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Основы пространственного анализа</li>
+        <li>
+    <a class="dropdown-item" href="./floor area ratio.html">
+ <span class="dropdown-text">Расчет плотности застройки</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./buffer.html">
@@ -158,20 +183,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Поиск ближайшего объекта сервиса</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./visualisation.html">
- <span class="dropdown-text">Создание тематических карт</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./terrain.html">
- <span class="dropdown-text">Создание карты рельефа и построение профилей местности</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./georeferencing.html">
- <span class="dropdown-text">Привязка растров</span></a>
+    <a class="dropdown-item" href="./point-density.html">
+ <span class="dropdown-text">Анализ данных ДТП</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./overlay.html">
- <span class="dropdown-text">Выбор земельного участка</span></a>
+ <span class="dropdown-text">Выбор оптимального земельного участка</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./relative-area.html">
@@ -206,7 +223,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./style.html">Общие настройки стиля объектов</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./start.html">Основы работы в QGIS</a></li><li class="breadcrumb-item"><a href="./style.html">Общие настройки стиля объектов</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Переключить боковую панель навигации" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -224,102 +241,169 @@ ul.task-list li input[type="checkbox"] {
       </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Основы работы в QGIS</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./start.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Установка программы</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./basics.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Начало работы</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./project.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Проект в QGIS</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./osm.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Работа с данными OSM</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./style.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Общие настройки стиля объектов</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./crs.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Работа с системами координат</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с открытыми данными</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./floor area ratio.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Расчет плотности застройки</span></a>
+  <a href="./osm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Работа с данными OSM</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./layout.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Оформление карт и макеты</span></a>
+  <a href="./nspd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Загрузка данных открытых государственных порталов</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./buffer.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Анализ доступности объектов</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./service-provision.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Анализ доступности и обеспеченности</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./location-allocation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Поиск ближайшего объекта сервиса</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
+ <span class="menu-text">Оформление карт</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./visualisation.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Создание тематических карт</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./layout.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Оформление карт и макеты</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
+ <span class="menu-text">Работа с растрами</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./terrain.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Создание карты рельефа и построение профилей местности</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./georeferencing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Привязка растров</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false">
+ <span class="menu-text">Основы пространственного анализа</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="false" aria-label="Переключить раздел">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./overlay.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Выбор земельного участка</span></a>
+  <a href="./floor area ratio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Расчет плотности застройки</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./buffer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности объектов</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./service-provision.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ доступности и обеспеченности</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./location-allocation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Поиск ближайшего объекта сервиса</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./point-density.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Анализ данных ДТП</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./overlay.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Выбор оптимального земельного участка</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./relative-area.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Анализ пространственных взаимоотношений</span></a>
   </div>
 </li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -352,7 +436,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./start.html">Основы работы в QGIS</a></li><li class="breadcrumb-item"><a href="./style.html">Общие настройки стиля объектов</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Общие настройки стиля объектов</h1>
 </div>
