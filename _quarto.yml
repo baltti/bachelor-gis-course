@@ -14,8 +14,8 @@ website:
       - href: lectures.qmd
         text: Лекции
       - sidebar:practice
-  #    - href: exam.qmd
-  #      text: Экзамен
+      - href: exam.qmd
+        text: Экзамен
       - href: homework.qmd
         text: Практическая работа
     right: 
