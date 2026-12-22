@@ -15,7 +15,7 @@ author:
 ::: callout-note
 ## Цитирование материалов
 
-*Балтыжакова Т.И.* **Геоинформационные системы** : сайт. 2026. — URL: <https://baltti.github.io/bachelor-gis-course/>. DOI: [https://doi.org/10.5281/zenodo.25374926](10.5281/zenodo.25374926)
+*Балтыжакова Т.И.* **Геоинформационные системы** : сайт. 2026. — URL: <https://baltti.github.io/bachelor-gis-course/>. DOI: [10.5281/zenodo.25374926](https://doi.org/10.5281/zenodo.25374926)
 :::
 
 # О чем эта дисциплина?
